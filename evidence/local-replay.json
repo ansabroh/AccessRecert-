@@ -1,0 +1,239 @@
+{
+  "mode": "local SDK direct execution; mocked LLM; NOT live consensus",
+  "review": {
+    "attested": true,
+    "bundle": {
+      "organization": "example-org",
+      "records": [
+        {
+          "approvals": [
+            {
+              "approver": "manager-7",
+              "at": 1795900100
+            },
+            {
+              "approver": "security-4",
+              "at": 1795900200
+            }
+          ],
+          "decision": "RETAIN",
+          "id": "grant-1",
+          "justification": "Active on-call engineer for production incident response during this review period.",
+          "permissions": [
+            "deploy",
+            "read-logs"
+          ],
+          "reviewed_at": 1795900000,
+          "revoked_at": 0,
+          "role": "production-admin",
+          "subject": "user-17"
+        },
+        {
+          "approvals": [
+            {
+              "approver": "manager-7",
+              "at": 1795900100
+            },
+            {
+              "approver": "security-4",
+              "at": 1795900200
+            }
+          ],
+          "decision": "REVOKE",
+          "id": "grant-2",
+          "justification": "Engineer is no longer on call; production administrative access must be revoked.",
+          "permissions": [],
+          "reviewed_at": 1795900000,
+          "revoked_at": 1795900300,
+          "role": "production-admin",
+          "subject": "user-18"
+        }
+      ],
+      "snapshot_at": 1795910500,
+      "source": {
+        "artifact": "{\"organization\":\"example-org\",\"records\":[{\"approvals\":[{\"approver\":\"manager-7\",\"at\":1795900100},{\"approver\":\"security-4\",\"at\":1795900200}],\"decision\":\"RETAIN\",\"id\":\"grant-1\",\"justification\":\"Active on-call engineer for production incident response during this review period.\",\"permissions\":[\"deploy\",\"read-logs\"],\"reviewed_at\":1795900000,\"revoked_at\":0,\"role\":\"production-admin\",\"subject\":\"user-17\"},{\"approvals\":[{\"approver\":\"manager-7\",\"at\":1795900100},{\"approver\":\"security-4\",\"at\":1795900200}],\"decision\":\"REVOKE\",\"id\":\"grant-2\",\"justification\":\"Engineer is no longer on call; production administrative access must be revoked.\",\"permissions\":[],\"reviewed_at\":1795900000,\"revoked_at\":1795900300,\"role\":\"production-admin\",\"subject\":\"user-18\"}],\"snapshot_at\":1795910500}",
+        "artifact_bytes": 771,
+        "artifact_sha256": "fec320516938c7e765a40911ad1e1f734c0c5aaaaf55eef19de64a19981bc9f6",
+        "commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "export_id": "export-2026-11",
+        "provider": "synthetic-idp"
+      }
+    },
+    "bundle_hash": "6527281082e6738fabcc1ce2bb58875eaf03501a69aca20fad54a507e7dc70b9",
+    "challenges": 0,
+    "finalize_after": 1795957200,
+    "outcome": "COMPLIANT",
+    "owner": "0x1111111111111111111111111111111111111111",
+    "policy": {
+      "attestor": "0x3333333333333333333333333333333333333333",
+      "challenge_seconds": 3600,
+      "evidence_deadline": 1796515200,
+      "organization": "example-org",
+      "period_start": 1795824000,
+      "review_deadline": 1795910400,
+      "roles": {
+        "production-admin": {
+          "approvers": [
+            "manager-7",
+            "security-4"
+          ],
+          "justification_rule": "Retain only for an active on-call engineer responsible for production incident response. Revoke if no longer on call.",
+          "permissions": [
+            "deploy",
+            "read-logs"
+          ],
+          "revoke_seconds": 3600
+        }
+      },
+      "scope": [
+        {
+          "id": "grant-1",
+          "role": "production-admin",
+          "subject": "user-17"
+        },
+        {
+          "id": "grant-2",
+          "role": "production-admin",
+          "subject": "user-18"
+        }
+      ],
+      "submitter": "0x2222222222222222222222222222222222222222"
+    },
+    "policy_hash": "724dd6b2b72e4e66579957ae8bed9eb61ac8e61874081eca2c6601d8b0981884",
+    "receipt_hash": "e57f1c2b8a59c5643256ead119e7950f8332ea3c5a28dc96f4b4c63984803f99",
+    "revision": 1,
+    "state": "FINAL"
+  },
+  "receipt": {
+    "hash": "e57f1c2b8a59c5643256ead119e7950f8332ea3c5a28dc96f4b4c63984803f99",
+    "receipt": {
+      "assessed_at": 1795953600,
+      "authenticated": true,
+      "bundle_hash": "6527281082e6738fabcc1ce2bb58875eaf03501a69aca20fad54a507e7dc70b9",
+      "case_id": "local-review-1",
+      "deterministic": [
+        {
+          "id": "grant-1",
+          "reasons": [],
+          "status": "PASS"
+        },
+        {
+          "id": "grant-2",
+          "reasons": [],
+          "status": "PASS"
+        }
+      ],
+      "outcome": "COMPLIANT",
+      "policy_hash": "724dd6b2b72e4e66579957ae8bed9eb61ac8e61874081eca2c6601d8b0981884",
+      "previous_event": "8b84ac790f0a09e4eb052f495ea198a53798c53d4a5de6450462e10f5f9e317c",
+      "revision": 1,
+      "semantic": [
+        {
+          "id": "grant-1",
+          "quote": "Active on-call engineer for production incident response during this review period.",
+          "reason": "Justification meets locked role rule.",
+          "status": "PASS"
+        },
+        {
+          "id": "grant-2",
+          "quote": "Engineer is no longer on call; production administrative access must be revoked.",
+          "reason": "Justification meets locked role rule.",
+          "status": "PASS"
+        }
+      ],
+      "version": 1
+    }
+  },
+  "audit_head": {
+    "count": 6,
+    "hash": "5cc2ce8a9f7686e4556b93815127d2a217126ad21aff72977e6037101862edc7"
+  },
+  "events": [
+    {
+      "event": {
+        "action": "CREATE",
+        "actor": "0x1111111111111111111111111111111111111111",
+        "at": 1795737600,
+        "case_id": "local-review-1",
+        "payload": {
+          "policy_hash": "724dd6b2b72e4e66579957ae8bed9eb61ac8e61874081eca2c6601d8b0981884"
+        },
+        "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+        "sequence": 0
+      },
+      "hash": "da931a79931362d761c300cae095c0ea1ce496b165ce565e75aa551c17d98e51"
+    },
+    {
+      "event": {
+        "action": "LOCK",
+        "actor": "0x1111111111111111111111111111111111111111",
+        "at": 1795737600,
+        "case_id": "local-review-1",
+        "payload": {
+          "policy_hash": "724dd6b2b72e4e66579957ae8bed9eb61ac8e61874081eca2c6601d8b0981884"
+        },
+        "previous": "da931a79931362d761c300cae095c0ea1ce496b165ce565e75aa551c17d98e51",
+        "sequence": 1
+      },
+      "hash": "d05d81ffe2ec62174a60d6a8546d98f937c0b0e1c95bd44888c022637b44effa"
+    },
+    {
+      "event": {
+        "action": "SUBMIT",
+        "actor": "0x2222222222222222222222222222222222222222",
+        "at": 1795953600,
+        "case_id": "local-review-1",
+        "payload": {
+          "bundle_hash": "6527281082e6738fabcc1ce2bb58875eaf03501a69aca20fad54a507e7dc70b9",
+          "revision": 1
+        },
+        "previous": "d05d81ffe2ec62174a60d6a8546d98f937c0b0e1c95bd44888c022637b44effa",
+        "sequence": 2
+      },
+      "hash": "38a978e4d130ba9da112ced5814fe988e0e07f8e78a46bced5591458e94ee0a1"
+    },
+    {
+      "event": {
+        "action": "ATTEST",
+        "actor": "0x3333333333333333333333333333333333333333",
+        "at": 1795953600,
+        "case_id": "local-review-1",
+        "payload": {
+          "bundle_hash": "6527281082e6738fabcc1ce2bb58875eaf03501a69aca20fad54a507e7dc70b9"
+        },
+        "previous": "38a978e4d130ba9da112ced5814fe988e0e07f8e78a46bced5591458e94ee0a1",
+        "sequence": 3
+      },
+      "hash": "8b84ac790f0a09e4eb052f495ea198a53798c53d4a5de6450462e10f5f9e317c"
+    },
+    {
+      "event": {
+        "action": "ASSESS",
+        "actor": "0x3333333333333333333333333333333333333333",
+        "at": 1795953600,
+        "case_id": "local-review-1",
+        "payload": {
+          "outcome": "COMPLIANT",
+          "receipt_hash": "e57f1c2b8a59c5643256ead119e7950f8332ea3c5a28dc96f4b4c63984803f99"
+        },
+        "previous": "8b84ac790f0a09e4eb052f495ea198a53798c53d4a5de6450462e10f5f9e317c",
+        "sequence": 4
+      },
+      "hash": "8eaa34a7a39e6c59a634e25997e823a783056feeafd12160b2028057a015d520"
+    },
+    {
+      "event": {
+        "action": "FINALIZE",
+        "actor": "0x3333333333333333333333333333333333333333",
+        "at": 1795957200,
+        "case_id": "local-review-1",
+        "payload": {
+          "receipt_hash": "e57f1c2b8a59c5643256ead119e7950f8332ea3c5a28dc96f4b4c63984803f99"
+        },
+        "previous": "8eaa34a7a39e6c59a634e25997e823a783056feeafd12160b2028057a015d520",
+        "sequence": 5
+      },
+      "hash": "5cc2ce8a9f7686e4556b93815127d2a217126ad21aff72977e6037101862edc7"
+    }
+  ]
+}

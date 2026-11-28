@@ -1,0 +1,57 @@
+{
+  "organization": "example-org",
+  "snapshot_at": 1795910500,
+  "records": [
+    {
+      "id": "grant-1",
+      "subject": "user-17",
+      "role": "production-admin",
+      "permissions": [
+        "deploy",
+        "read-logs"
+      ],
+      "decision": "RETAIN",
+      "reviewed_at": 1795900000,
+      "approvals": [
+        {
+          "approver": "manager-7",
+          "at": 1795900100
+        },
+        {
+          "approver": "security-4",
+          "at": 1795900200
+        }
+      ],
+      "revoked_at": 0,
+      "justification": "Active on-call engineer for production incident response during this review period."
+    },
+    {
+      "id": "grant-2",
+      "subject": "user-18",
+      "role": "production-admin",
+      "permissions": [],
+      "decision": "REVOKE",
+      "reviewed_at": 1795900000,
+      "approvals": [
+        {
+          "approver": "manager-7",
+          "at": 1795900100
+        },
+        {
+          "approver": "security-4",
+          "at": 1795900200
+        }
+      ],
+      "revoked_at": 1795900300,
+      "justification": "Engineer is no longer on call; production administrative access must be revoked."
+    }
+  ],
+  "source": {
+    "provider": "synthetic-idp",
+    "export_id": "export-2026-11",
+    "commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "artifact": "{\"organization\":\"example-org\",\"records\":[{\"approvals\":[{\"approver\":\"manager-7\",\"at\":1795900100},{\"approver\":\"security-4\",\"at\":1795900200}],\"decision\":\"RETAIN\",\"id\":\"grant-1\",\"justification\":\"Active on-call engineer for production incident response during this review period.\",\"permissions\":[\"deploy\",\"read-logs\"],\"reviewed_at\":1795900000,\"revoked_at\":0,\"role\":\"production-admin\",\"subject\":\"user-17\"},{\"approvals\":[{\"approver\":\"manager-7\",\"at\":1795900100},{\"approver\":\"security-4\",\"at\":1795900200}],\"decision\":\"REVOKE\",\"id\":\"grant-2\",\"justification\":\"Engineer is no longer on call; production administrative access must be revoked.\",\"permissions\":[],\"reviewed_at\":1795900000,\"revoked_at\":1795900300,\"role\":\"production-admin\",\"subject\":\"user-18\"}],\"snapshot_at\":1795910500}",
+    "artifact_bytes": 771,
+    "artifact_sha256": "fec320516938c7e765a40911ad1e1f734c0c5aaaaf55eef19de64a19981bc9f6"
+  }
+}

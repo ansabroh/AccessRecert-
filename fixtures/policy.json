@@ -1,0 +1,35 @@
+{
+  "organization": "example-org",
+  "period_start": 1795824000,
+  "review_deadline": 1795910400,
+  "evidence_deadline": 1796515200,
+  "submitter": "0x2222222222222222222222222222222222222222",
+  "attestor": "0x3333333333333333333333333333333333333333",
+  "challenge_seconds": 3600,
+  "roles": {
+    "production-admin": {
+      "permissions": [
+        "deploy",
+        "read-logs"
+      ],
+      "approvers": [
+        "manager-7",
+        "security-4"
+      ],
+      "justification_rule": "Retain only for an active on-call engineer responsible for production incident response. Revoke if no longer on call.",
+      "revoke_seconds": 3600
+    }
+  },
+  "scope": [
+    {
+      "id": "grant-1",
+      "subject": "user-17",
+      "role": "production-admin"
+    },
+    {
+      "id": "grant-2",
+      "subject": "user-18",
+      "role": "production-admin"
+    }
+  ]
+}

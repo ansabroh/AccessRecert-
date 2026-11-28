@@ -1,0 +1,20 @@
+{
+  "network": "GenLayer Studio / Studionet",
+  "contract_address": "0x1aaD1E5346Bd52e4464E1D2a19e8a1aBA5769B76",
+  "deployment_transaction": "0xf1257f39e2e2e082c57af4c791a216f5a1ad7834c552bcbdb0d5edb92b10cba2",
+  "status": "FINALIZED",
+  "execution_result": "SUCCESS",
+  "consensus_result": "Accepted",
+  "execution_mode": "Normal",
+  "initial_validators": 5,
+  "deployer": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+  "source_sha256": "2c0335b84786c01466ef1d1b9d051a66bd3986f54f69b92dc75f7fa12723c76f",
+  "contract_explorer": "https://explorer-studio.genlayer.com/address/0x1aaD1E5346Bd52e4464E1D2a19e8a1aBA5769B76",
+  "transaction_explorer": "https://explorer-studio.genlayer.com/tx/0xf1257f39e2e2e082c57af4c791a216f5a1ad7834c552bcbdb0d5edb92b10cba2",
+  "finalized_audit_head": {
+    "count": 0,
+    "hash": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "live_review_lifecycle_verified": false,
+  "limitation": "Additional live sample-review transaction blocked by automatic approval review; requires explicit authorization for additional wallet transactions. Full lifecycle verified locally with mocked LLM responses."
+}

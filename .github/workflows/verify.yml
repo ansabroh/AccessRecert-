@@ -1,0 +1,21 @@
+name: Verify AccessRecert
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  contract:
+    runs-on: ubuntu-latest
+    env:
+      GENVM_VERSION: v0.2.16
+      PYTEST_DISABLE_PLUGIN_AUTOLOAD: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements-dev.txt
+      - run: python scripts/make_fixtures.py
+      - run: pytest -q
+      - run: genvm-lint check contracts/access_recert.py --json
+      - run: genvm-lint schema contracts/access_recert.py
