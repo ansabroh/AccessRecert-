@@ -5,7 +5,7 @@ from gltest.direct import VMContext, deploy_contract
 ROOT=Path(__file__).resolve().parents[1]
 vm=VMContext()
 with vm.activate():
-    contract=deploy_contract(ROOT/'contracts/access_recert.py', vm)
+    contract=deploy_contract(ROOT/'contracts/access_recert.py', vm, sdk_version='v0.2.16')
     from genlayer import Address
     vm.sender=Address('0x'+'1'*40)
     vm.warp('2026-11-27T00:00:00Z')

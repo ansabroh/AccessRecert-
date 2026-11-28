@@ -26,7 +26,7 @@ def sync(b):
 def env():
     vm=VMContext()
     with vm.activate():
-        c=deploy_contract(ROOT/'contracts/access_recert.py',vm)
+        c=deploy_contract(ROOT/'contracts/access_recert.py',vm,sdk_version='v0.2.16')
         vm.sender=addr(OWNER)
         vm.warp('2026-11-27T00:00:00Z')
         yield vm,c
